@@ -497,7 +497,7 @@ $(document).ready(function () {
                 text: 'Excel',
 
                 exportOptions: {
-                    columns: ':not(:first-child)',
+                      columns: ':visible',
 
                     rows: function (idx, data, node) {
                         return exportSelectedRows(idx, data, node);
