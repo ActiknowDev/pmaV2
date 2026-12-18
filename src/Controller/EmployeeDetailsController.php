@@ -881,23 +881,58 @@ class EmployeeDetailsController extends AppController
           }
       }
       unset($request_data['user_image']);
-      $usertable = $this->Users->patchEntity($user, $request_data);
 
-      $this->Users->save($usertable);
+     $usertable = $this->Users->patchEntity($user, $request_data);
 
-      // $request_data["user_id"] = $usertable->id;
-        $userId = $usertable->id;
+      // For new employee, initially employee_id will be NULL
+      if (empty($request_data['user_id'])) {
+          $usertable->employee_id = null;
+      }
 
-      // Generate employee ID using the user ID
-       $employeeId = 'C' . str_pad((string)$userId, 5, '0', STR_PAD_LEFT);
+      // First save: Generate AUTO_INCREMENT user ID
+      if (!$this->Users->save($usertable)) {
+          debug($usertable->getErrors());
+          exit;
+      }
 
-      // Save employee ID in the employee_id field
-      $usertable->employee_id = $employeeId;
+      $userId = $usertable->id;
 
-      $this->Users->save($usertable);
+      // Generate employee ID using auto-increment ID
+      if (empty($request_data['user_id'])) {
 
-      // Keep your existing user_id variable
-      $request_data["user_id"] = $userId;
+          $employeeId = 'C' . str_pad(
+              (string)$userId,
+              5,
+              '0',
+              STR_PAD_LEFT
+          );
+
+          $usertable->employee_id = $employeeId;
+
+          if (!$this->Users->save($usertable)) {
+              debug($usertable->getErrors());
+              exit;
+          }
+      }
+
+      $request_data['user_id'] = $userId;
+      // $usertable = $this->Users->patchEntity($user, $request_data);
+
+      // $this->Users->save($usertable);
+
+      // // $request_data["user_id"] = $usertable->id;
+      //   $userId = $usertable->id;
+
+      // // Generate employee ID using the user ID
+      //  $employeeId = 'C' . str_pad((string)$userId, 5, '0', STR_PAD_LEFT);
+
+      // // Save employee ID in the employee_id field
+      // $usertable->employee_id = $employeeId;
+
+      // $this->Users->save($usertable);
+
+      // // Keep your existing user_id variable
+      // $request_data["user_id"] = $userId;
 
 
       // $my_team_res_tab = TableRegistry::get('MyTeamResources');
