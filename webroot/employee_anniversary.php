@@ -189,7 +189,7 @@ if ($conn) {
          // var_dump($bccEmails);
          // exit();
 
-         $path1 = 'https://pma.actiknow.com/assets/anniversary_new'.$yearsSinceJoining.'.png';
+         $path1 = 'https://pma.actiknow.com/assets/anniversary_new/'.$yearsSinceJoining.'.png';
          $ribbon = 'https://pma.actiknow.com/assets/ribbons/'.$yearsSinceJoining.'.png';
 	            $body = '<!doctype html>
                         <html lang="en">
