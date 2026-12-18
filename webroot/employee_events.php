@@ -4,7 +4,7 @@ require __DIR__ . '/../vendor/autoload.php';
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 $conn = mysqli_connect("localhost", "root", "Acti@n8n@know25", "pma");
-// $conn = mysqli_connect("localhost", "root", "", "pma");
+// $conn = mysqli_connect("localhost", "root", "", "pmav2");
 
 if ($conn) {
    
@@ -92,6 +92,8 @@ if ($conn) {
         $uid = $row['uid'];
         $dob_date = date('d', strtotime($dob));
         $current_date = date('d');
+      //   var_dump($row);
+      //    exit();
 
         if ($dob_date != $current_date) {
             $beleted = 'belated';
@@ -104,7 +106,7 @@ if ($conn) {
             continue;
          }
 
-   $image_array = array("https://pma.actiknow.com/assets/Birthday/1.jpg", "https://pma.actiknow.com/assets/Birthday/2.jpg", "https://pma.actiknow.com/assets/Birthday/3.jpg", "https://pma.actiknow.com/assets/Birthday/4.jpg", "https://pma.actiknow.com/assets/Birthday/5.jpg","https://pma.actiknow.com/assets/Birthday/6.jpg","https://pma.actiknow.com/assets/Birthday/7.jpg","https://pma.actiknow.com/assets/Birthday/8.jpg","https://pma.actiknow.com/assets/Birthday/9.jpg","https://pma.actiknow.com/assets/Birthday/10.jpg","https://pma.actiknow.com/assets/Birthday/11.jpg","https://pma.actiknow.com/assets/Birthday/12.jpg","https://pma.actiknow.com/assets/Birthday/13.jpg","https://pma.actiknow.com/assets/Birthday/14.jpg","https://pma.actiknow.com/assets/Birthday/15.jpg","https://pma.actiknow.com/assets/Birthday/16.jpg","https://pma.actiknow.com/assets/Birthday/17.jpg","https://pma.actiknow.com/assets/Birthday/18.jpg","https://pma.actiknow.com/assets/Birthday/19.jpg");
+   $image_array = array("https://pma.actiknow.com/assets/birthday_new/1.jpg", "https://pma.actiknow.com/assets/birthday_new/2.jpg", "https://pma.actiknow.com/assets/birthday_new/3.jpg", "https://pma.actiknow.com/assets/birthday_new/4.jpg", "https://pma.actiknow.com/assets/birthday_new/5.jpg","https://pma.actiknow.com/assets/birthday_new/6.jpg","https://pma.actiknow.com/assets/birthday_new/7.jpg","https://pma.actiknow.com/assets/birthday_new/8.jpg","https://pma.actiknow.com/assets/birthday_new/9.jpg","https://pma.actiknow.com/assets/birthday_new/10.jpg");
    $randomImage = array_rand($image_array);
    $randomImageGet = $image_array[$randomImage];
 
@@ -135,41 +137,78 @@ if ($conn) {
          $path = $randomImageGet;
 	            $body = '
 	                    <!DOCTYPE html>
-	                  <html>
-	                  <head></head>
-	                  <body>
-	                    <table width="100%" cellspacing="0" cellpadding="0" border="0" style="font-family:arial!important;font-size:12px!important;margin:auto;">
-	                      <tr>
-	                        <td style="font-size: large;">
-	                          <p style="color:rgb(204,0,0);font-family:&quot;comic sans ms&quot;,sans-serif;font-size:large;font-weight: bold;">Dear All, </p>
-	                          <p style="font-family:&quot;comic sans ms&quot;,sans-serif;font-weight: bold;">Please join me in wishing <span style="color:#ff9900;">'.$row['name'].'</span> a '.$beleted.' <span style="color:#9900ff;">"HAPPY BIRTHDAY"</span>.</p>
-	                         
-	                        </td>
-	                      </tr>
-                         <tr>
-	                        <td>
-	                          <img src="'.$path.'" style="height: auto; width:60%;">
-	                          <br><br>
-                             <span style="color: #000;">--<span>
-	                        </td>
-	                      </tr>
-                         <tr>
-	                        <td style="">
-                           <span style="color:rgb(11,83,148);font-family:arial,helvetica,sans-serif">Best Regards,</span><br><br>
-                           <font color="#0b5394"><b>ActiKnow Consulting Pvt Ltd</b><br><b>M:&nbsp;</b>011 45052711<br><b>Skype: </b>actiknow<br><b>W:&nbsp;</b></font>
-                           <span style="color:rgb(34,34,34)">&nbsp;</span>
-                           <a href="http://www.actiknow.com/" style="color:rgb(17,85,204);font-family:arial,helvetica,sans-serif;font-size:12.8px" target="_blank">www.actiknow.com</a>
-	                        </td>
-	                      </tr>
-                         <tr>
-                         <td>
-                         <div dir="ltr"><p style="font-size:12.8px;"><font color="#0b5394"><b><img width="420" height="109" src="https://pma.actiknow.com/assets/footer_mail_logo.png" class="CToWUd a6T" data-bit="iit" tabindex="0"><div class="a6S" dir="ltr" style="opacity: 0.01; left: 380px; top: 847.656px;"><span data-is-tooltip-wrapper="true" class="a5q" jsaction="JIbuQc:.CLIENT"><button class="VYBDae-JX-I VYBDae-JX-I-ql-ay5-ays CgzRE" jscontroller="PIVayb" jsaction="click:h5M12e; clickmod:h5M12e;pointerdown:FEiYhc;pointerup:mF5Elf;pointerenter:EX0mI;pointerleave:vpvbp;pointercancel:xyn4sd;contextmenu:xexox;focus:h06R8; blur:zjh6rb;mlnRJb:fLiPzd;" data-idom-class="CgzRE" jsname="hRZeKc" aria-label="Download attachment " data-tooltip-enabled="true" data-tooltip-id="tt-c8" data-tooltip-classes="AZPksf" id="" jslog="91252; u014N:cOuCgd,Kr2w4b,xr6bB; 4:WyIjbXNnLWY6MTc5NzY0NTc5NDY3MjkxNDY3MiJd; 43:WyJpbWFnZS9qcGVnIl0."><span class="OiePBf-zPjgPe VYBDae-JX-UHGRz"></span><span class="bHC-Q" data-unbounded="false" jscontroller="LBaJxb" jsname="m9ZlFb" soy-skip="" ssk="6:RWVI5c"></span><span class="VYBDae-JX-ank-Rtc0Jf" jsname="S5tZuc" aria-hidden="true"><span class="bzc-ank" aria-hidden="true"><svg height="20" viewBox="0 -960 960 960" width="20" focusable="false" class=" aoH"><path d="M480-336 288-528l51-51 105 105v-342h72v342l105-105 51 51-192 192ZM263.72-192Q234-192 213-213.15T192-264v-72h72v72h432v-72h72v72q0 29.7-21.16 50.85Q725.68-192 695.96-192H263.72Z"></path></svg></span></span><div class="VYBDae-JX-ano"></div></button><div class="ne2Ple-oshW8e-J9" id="tt-c8" role="tooltip" aria-hidden="true">Download</div></span></div><br></b></font></p><p style="font-size:12.8px"><font color="#0b5394"><span style="font-size:9pt;font-family:Arial,sans-serif"></span></font></p><div style="font-size:12.8px"><span style="font-size:9pt;font-family:Arial,sans-serif"><hr width="100%" size="1" align="left" noshade="" style="color:black"></span></div><p style="font-size:12.8px"></p><p style="font-size:12.8px"><span style="color:black"><font size="1">This message is intended only for the named recipient and may contain confidential, proprietary or legally privileged information. Unauthorized individuals or entities are not permitted access to this information. Any dissemination, distribution, or copying of this information is strictly prohibited. If you have received this message in error, please advise the sender by reply e-mail, and delete this message and any attachments</font></span></p></div>
-                         </td>
-                         </tr>
-	                    </table>
-	                    
-	                  </body>
-	                  </html>';
+                        <html lang="en">
+                        <head>
+                        <meta charset="UTF-8">
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                        <title>Happy Birthday, '.trim($row['name']).'!</title>
+                        </head>
+                        <body style="margin: 0; padding: 0; background-color: #f4f4f4; font-family: Arial, Helvetica, sans-serif;">
+                        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" border="0" style="background-color: #f4f4f4; padding: 24px 0;">
+                           <tr>
+                              <td align="center">
+                              <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" style="max-width: 600px; width: 100%; background-color: #ffffff; border-top: 8px solid #8B0029; border-bottom: 8px solid #8B0029; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
+                                 <tr>
+                                    <td align="center" style="padding: 32px 32px 16px 32px;">
+                                 <img src="https://pma.actiknow.com/assets/actiknow-logo.png" alt="Actiknow" width="180" style="display:block; border:0;"> 
+                                    <div style="width: 240px; height: 2px; background-color: #8B0029; margin: 14px auto 0 auto;"></div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td style="padding: 16px 24px 24px 24px; color: #222222; font-size: 16px; line-height: 1.6;">
+                                    <p style="margin: 0 0 14px 0;">Hi everyone,</p>
+                                    <p style="margin: 0 0 14px 0;">
+                                       Let\'s take a moment to wish <strong style="color: #8B0029;">'.trim($row['name']).'</strong> a '.$beleted.' Happy Birthday!
+                                    </p>
+                                    <p style="margin: 0;">
+                                       May your special day be filled with happiness, laughter, and wonderful memories. Wishing you good health, continued success, and a fantastic year ahead!
+                                    </p>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="center" style="padding: 0 24px;">
+                                    <img src="'.$path.'"
+                                          alt="Happy Birthday Cake"
+                                          width="552"
+                                          style="display: block; width: 100%; max-width: 552px; height: auto; border: 0; border-radius: 6px;">
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="center" style="padding: 16px 24px 24px 24px;">
+                                    <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="background-color: #8B0029; border-radius: 4px;">
+                                       <tr>
+                                          <td align="center" style="padding: 12px 36px; color: #ffffff; font-size: 22px; font-weight: bold; letter-spacing: 0.4px;">
+                                          Happy Birthday, '.trim($row['name']).'!
+                                          </td>
+                                       </tr>
+                                    </table>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td style="padding: 0 24px;">
+                                    <div style="height: 1px; background-color: #8B0029; width: 100%;"></div>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td style="padding: 16px 24px 24px 24px; color: #222222; font-size: 14px; line-height: 1.6;">
+                                    <p style="margin: 0 0 4px 0;">Best Regards,</p>
+                                    <p style="margin: 0;">Actiknow Consulting Pvt Ltd</p>
+                                    <p style="margin: 0;">M: 011 45052711</p>
+                                    <p style="margin: 0;">Skype: actiknow</p>
+                                    <p style="margin: 0;">
+                                       <a href="https://www.actiknow.com" style="color: #8B0029; text-decoration: underline;">www.actiknow.com</a>
+                                    </p>
+                                    </td>
+                                 </tr>
+
+                              </table>
+
+                              </td>
+                           </tr>
+                        </table>
+
+                        </body>
+                        </html>';
 
 
 	               $mail = new PHPMailer(true);
