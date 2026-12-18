@@ -8,7 +8,7 @@ use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\Exception;
 
 $conn = mysqli_connect("localhost", "root", "Acti@n8n@know25", "pma");
-// $conn = mysqli_connect("localhost", "root", "", "pma");
+// $conn = mysqli_connect("localhost", "root", "", "pmav2");
 
 if ($conn) {
 
@@ -189,45 +189,64 @@ if ($conn) {
          // var_dump($bccEmails);
          // exit();
 
-         $path1 = 'https://pma.actiknow.com/assets/anniversary/'.$yearsSinceJoining.'.png';
-	            $body = '
-	                    <!DOCTYPE html>
-	                  <html>
-	                  <head></head>
-	                  <body>
-	                    <table width="100%" cellspacing="0" cellpadding="0" border="0" style="font-family:arial!important;font-size:12px!important;margin:auto;">
-	                      <tr>
-	                        <td style="font-size: large; font-style: italic;">
-                           <p><i style="font-size:12.8px;font-family:&quot;times new roman&quot;,serif"><b style="font-size:large"><font color="#cc0000">Dear '.$row['name'].',</font></b></i></p>
-                           <p style="font-family:arial,sans-serif;font-size:13px;margin:0px"><i style="font-family:&quot;times new roman&quot;,serif"><font style="font-weight:bold;font-size:large">We would like to&nbsp;congratulate</font><font style="font-weight:bold;font-size:large">&nbsp;you&nbsp;on&nbsp;your&nbsp;<wbr>successful&nbsp;completion&nbsp;of&nbsp;</font><font color="#9900ff" style="font-weight:bold;font-size:large">'.ucwords($yearinword).'&nbsp;<wbr>'.$year_str.'</font><b><font color="#9900ff">&nbsp;</font></b><font style="font-weight:bold;font-size:large">with&nbsp;<font color="#9900ff">Actiknow</font></font><font style="font-weight:bold;font-size:large">.</font></i></p>
-                             <p style="font-family:arial,sans-serif;font-size:13px;margin:0px"><i style="font-family:&quot;times new roman&quot;,serif"><span style="font-weight:bold;font-size:large;color:rgb(56,118,29)">Your contribution to the company is highly appreciated.</span></i><i style="font-family:&quot;times new roman&quot;,serif"><font style="font-weight:bold;font-size:large"><br></font></i></p>
-	                         
-	                        </td>
-	                      </tr>
-                         <tr>
-	                        <td>
-	                          <img src="'.$path1.'" style="height: auto; width:60%;">
-	                          <br><br>
-                             <span style="color: #000;">--<span>
-	                        </td>
-	                      </tr>
-                         <tr>
-	                        <td style="">
-                           <span style="color:rgb(11,83,148);font-family:arial,helvetica,sans-serif">Best Regards,</span><br><br>
-                           <font color="#0b5394"><b>ActiKnow Consulting Pvt Ltd</b><br><b>M:&nbsp;</b>011 45052711<br><b>Skype: </b>actiknow<br><b>W:&nbsp;</b></font>
-                           <span style="color:rgb(34,34,34)">&nbsp;</span>
-                           <a href="http://www.actiknow.com/" style="color:rgb(17,85,204);font-family:arial,helvetica,sans-serif;font-size:12.8px" target="_blank">www.actiknow.com</a>
-	                        </td>
-	                      </tr>
-                         <tr>
-                         <td>
-                         <div dir="ltr"><p style="font-size:12.8px;"><font color="#0b5394"><b><img width="420" height="109" src="https://pma.actiknow.com/assets/footer_mail_logo.png" class="CToWUd a6T" data-bit="iit" tabindex="0"><div class="a6S" dir="ltr" style="opacity: 0.01; left: 380px; top: 847.656px;"><span data-is-tooltip-wrapper="true" class="a5q" jsaction="JIbuQc:.CLIENT"><button class="VYBDae-JX-I VYBDae-JX-I-ql-ay5-ays CgzRE" jscontroller="PIVayb" jsaction="click:h5M12e; clickmod:h5M12e;pointerdown:FEiYhc;pointerup:mF5Elf;pointerenter:EX0mI;pointerleave:vpvbp;pointercancel:xyn4sd;contextmenu:xexox;focus:h06R8; blur:zjh6rb;mlnRJb:fLiPzd;" data-idom-class="CgzRE" jsname="hRZeKc" aria-label="Download attachment " data-tooltip-enabled="true" data-tooltip-id="tt-c8" data-tooltip-classes="AZPksf" id="" jslog="91252; u014N:cOuCgd,Kr2w4b,xr6bB; 4:WyIjbXNnLWY6MTc5NzY0NTc5NDY3MjkxNDY3MiJd; 43:WyJpbWFnZS9qcGVnIl0."><span class="OiePBf-zPjgPe VYBDae-JX-UHGRz"></span><span class="bHC-Q" data-unbounded="false" jscontroller="LBaJxb" jsname="m9ZlFb" soy-skip="" ssk="6:RWVI5c"></span><span class="VYBDae-JX-ank-Rtc0Jf" jsname="S5tZuc" aria-hidden="true"><span class="bzc-ank" aria-hidden="true"><svg height="20" viewBox="0 -960 960 960" width="20" focusable="false" class=" aoH"><path d="M480-336 288-528l51-51 105 105v-342h72v342l105-105 51 51-192 192ZM263.72-192Q234-192 213-213.15T192-264v-72h72v72h432v-72h72v72q0 29.7-21.16 50.85Q725.68-192 695.96-192H263.72Z"></path></svg></span></span><div class="VYBDae-JX-ano"></div></button><div class="ne2Ple-oshW8e-J9" id="tt-c8" role="tooltip" aria-hidden="true">Download</div></span></div><br></b></font></p><p style="font-size:12.8px"><font color="#0b5394"><span style="font-size:9pt;font-family:Arial,sans-serif"></span></font></p><div style="font-size:12.8px"><span style="font-size:9pt;font-family:Arial,sans-serif"><hr width="100%" size="1" align="left" noshade="" style="color:black"></span></div><p style="font-size:12.8px"></p><p style="font-size:12.8px"><span style="color:black"><font size="1">This message is intended only for the named recipient and may contain confidential, proprietary or legally privileged information. Unauthorized individuals or entities are not permitted access to this information. Any dissemination, distribution, or copying of this information is strictly prohibited. If you have received this message in error, please advise the sender by reply e-mail, and delete this message and any attachments</font></span></p></div>
-                         </td>
-                         </tr>
-	                    </table>
-	                    
-	                  </body>
-	                  </html>';
+         $path1 = 'https://pma.actiknow.com/assets/anniversary_new'.$yearsSinceJoining.'.png';
+         $ribbon = 'https://pma.actiknow.com/assets/ribbons/'.$yearsSinceJoining.'.png';
+	            $body = '<!doctype html>
+                        <html lang="en">
+                        <head>
+                        <meta charset="utf-8">
+                        <meta name="viewport" content="width=device-width, initial-scale=1">
+                        <title>Happy Work Anniversary!</title>
+                        </head>
+                        <body style="margin:0; padding:0; background-color:#f3f1ed; -webkit-text-size-adjust:100%; -ms-text-size-adjust:100%;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f3f1ed" style="width:100%; border-collapse:collapse;">
+                           <tr>
+                              <td align="center" style="padding:0;">
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fffdf9" style="width:100%; max-width:600px; border-collapse:collapse;">
+                                 <tr>
+                                    <td align="left" style="padding:28px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
+                                    <strong>Dear '.trim($row['name']).',</strong>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="left" style="padding:16px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
+                                    Congratulations on completing <strong>'.ucwords($yearinword).' '.$year_str.' with Actiknow!</strong>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="left" style="padding:15px 7% 0;">
+                                    <img src="'.$path1.'" width="470" style="display:block; width:470px; max-width:100%; height:auto; max-height:124px; object-fit:contain; border:0;">
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="left" style="padding:26px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
+                                    Your dedication, hard work, and valuable contributions over the past year are truly appreciated. Thank you for being an important part of our journey.
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="left" style="padding:16px 7% 0;">
+                                    <img src="'.$ribbon.'" width="470" alt="Happy Work Anniversary!" style="display:block; width:470px; max-width:100%; height:auto; border:0;">
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="left" style="padding:23px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
+                                    We wish you continued growth, success, and many more milestones ahead!
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td align="center" style="padding:46px 7% 34px;">
+                                    <img src="https://pma.actiknow.com/assets/actiknow-logo.png" width="145" alt="Actiknow" style="display:block; width:145px; max-width:100%; height:auto; border:0; margin:0 auto;">
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td height="7" bgcolor="#c18a5a" style="height:7px; font-size:0; line-height:7px; mso-line-height-rule:exactly;">&nbsp;</td>
+                                 </tr>
+                              </table>
+                              </td>
+                           </tr>
+                        </table>
+                        </body>
+                        </html>';
 
 
 	               // $mail = new PHPMailer;
