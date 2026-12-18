@@ -202,10 +202,16 @@ if ($conn) {
                         <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f3f1ed" style="width:100%; border-collapse:collapse;">
                            <tr>
                               <td align="center" style="padding:0;">
-                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fffdf9" style="width:100%; max-width:600px; border-collapse:collapse;">
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fffdf9" style="width:100%; max-width:600px; border-top: 8px solid #8B0029; border-bottom: 8px solid #8B0029; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);">
+                              <tr>
+                                 <td align="center" style="padding: 4px 32px 16px 32px;">
+                                    <img src="https://pma.actiknow.com/assets/actiknow-logo.png" alt="Actiknow" width="180" style="display:block; border:0;"> 
+                                    <div style="width: 240px; height: 2px; background-color: #8B0029; margin: 0px auto 0 auto;"></div>
+                                 </td>
+                              </tr>
                                  <tr>
-                                    <td align="left" style="padding:28px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
-                                    <strong>Dear '.trim($row['name']).',</strong>
+                                    <td align="left" style="padding:5px 7% 0; font-family:Arial, Helvetica, sans-serif; font-size:16px; line-height:27px; mso-line-height-rule:exactly; color:#111111;">
+                                    <strong>Dear <span style="color: #8b0029;"> '.trim($row['name']).',</span></strong>
                                     </td>
                                  </tr>
                                  <tr>
@@ -234,12 +240,23 @@ if ($conn) {
                                     </td>
                                  </tr>
                                  <tr>
-                                    <td align="center" style="padding:46px 7% 34px;">
-                                    <img src="https://pma.actiknow.com/assets/actiknow-logo.png" width="145" alt="Actiknow" style="display:block; width:145px; max-width:100%; height:auto; border:0; margin:0 auto;">
+                                    <td style="padding: 18px 45px 10px 39px;">
+                                    <div style="height: 1px; background-color: #8B0029; width: 100%;"></div>
                                     </td>
                                  </tr>
                                  <tr>
-                                    <td height="7" bgcolor="#c18a5a" style="height:7px; font-size:0; line-height:7px; mso-line-height-rule:exactly;">&nbsp;</td>
+                                    <td style="padding: 5px 40px 15px 40px; color: #222222; font-size: 14px; line-height: 1.6;">
+                                    <p style="margin: 0 0 4px 0;">Best Regards,</p>
+                                    <p style="margin: 0;">Actiknow Consulting Pvt Ltd</p>
+                                    <p style="margin: 0;">M: 011 45052711</p>
+                                    <p style="margin: 0;">Skype: actiknow</p>
+                                    <p style="margin: 0;">
+                                       <a href="https://www.actiknow.com" style="color: #8B0029; text-decoration: underline;">www.actiknow.com</a>
+                                    </p>
+                                    </td>
+                                 </tr>
+                                 <tr>
+                                    <td height="7" style="height:7px; font-size:0; line-height:7px; mso-line-height-rule:exactly;">&nbsp;</td>
                                  </tr>
                               </table>
                               </td>

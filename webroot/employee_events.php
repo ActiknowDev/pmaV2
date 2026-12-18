@@ -149,9 +149,9 @@ if ($conn) {
                               <td align="center">
                               <table role="presentation" width="600" cellspacing="0" cellpadding="0" border="0" style="max-width: 600px; width: 100%; background-color: #ffffff; border-top: 8px solid #8B0029; border-bottom: 8px solid #8B0029; border-radius: 6px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06);">
                                  <tr>
-                                    <td align="center" style="padding: 32px 32px 16px 32px;">
+                                    <td align="center" style="padding: 8px 32px 8px 32px;">
                                  <img src="https://pma.actiknow.com/assets/actiknow-logo.png" alt="Actiknow" width="180" style="display:block; border:0;"> 
-                                    <div style="width: 240px; height: 2px; background-color: #8B0029; margin: 14px auto 0 auto;"></div>
+                                    <div style="width: 240px; height: 2px; background-color: #8B0029; margin: 1px auto 0 auto;"></div>
                                     </td>
                                  </tr>
                                  <tr>
